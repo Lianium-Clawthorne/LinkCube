@@ -1,0 +1,27 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml>
+
+    <Figure>
+		<Part>
+			<Vertices>
+				<Add Vector="-W; -W; -W"/>
+				<Add Vector="-W; -W; W"/>
+				<Add Vector="-W; W; -W"/>
+				<Add Vector="-W; W; W"/>
+				<Add Vector="W; -W; -W"/>
+				<Add Vector="W; -W; W"/>
+				<Add Vector="W; W; -W"/>
+				<Add Vector="W; W; W"/>
+			</Vertices>
+			<Faces>
+				<Face Color="C80000" VertexIndexes="0; 1; 3; 2"/>
+				<Face Color="FF800A" VertexIndexes="5; 4; 6; 7"/>
+				<Face Color="0000C8" VertexIndexes="1; 0; 4; 5"/>
+				<Face Color="009600" VertexIndexes="2; 3; 7; 6"/>
+				<Face Color="FFFF00" VertexIndexes="0; 2; 6; 4"/>
+				<Face Color="FFFFFF" VertexIndexes="3; 1; 5; 7"/>
+			</Faces>
+		</Part>
+
+    </Figure>
+</xml>

@@ -1,0 +1,34 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml Data_Version = "2" >
+
+    <Interface>
+        <Name>Curvy Copter</Name>
+        <Menu>Other cubes\Edge Turning\Helicopter cube\Curvy Copter</Menu>
+        <Inventor>Tom van der Zanden</Inventor>
+        <Programmer>Skallos</Programmer>
+        <Added>2017-05-16</Added>
+        <Link>https://twistypuzzles.com/app/museum/museum_showitem.php?pkey=1678</Link>
+    </Interface>
+
+    <Script>
+        W := 0.5;
+
+        D := 0;
+    </Script>
+
+    <Axes TurningAngles = "Pi" JumbleAngle = "Arccos(1/3)" PlaneDistances = "-D; D"> #Type = "Cone" SlopeAngle = " Pi / 4 " Side = "1"#
+        <Axis NormVector = " 0;  1; 1" />
+        <Axis NormVector = " 1;  0; 1" />
+        <Axis NormVector = " 0; -1; 1" />
+        <Axis NormVector = "-1;  0; 1" />
+        <Axis NormVector = "-1;  1; 0" />
+        <Axis NormVector = " 1;  1; 0" />
+    </Axes>
+
+    <Figure>
+        <LoadFrom File = "Figures\Cube.xml" />
+
+        <SplitByAxes/>
+
+    </Figure>
+</xml>

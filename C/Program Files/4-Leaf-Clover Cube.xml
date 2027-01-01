@@ -1,0 +1,34 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml Data_Version = "2" >
+
+    <Interface>
+        <Name>4-Leaf-Clover Cube</Name>
+        <Menu>Other cubes\Edge Turning\4-Leaf-Clover Cube</Menu>
+        <Inventor>Yukang Wu</Inventor>
+        <Programmer>xchemist</Programmer>
+        <Added>2020-02-19</Added>
+        <Link>https://twistypuzzles.com/app/museum/museum_showitem.php?pkey=6490</Link>
+    </Interface>
+
+    <Script>
+        W := 0.5;
+
+        D := (sqrt(2)-1) * W;
+    </Script>
+
+    <Axes TurningAngles = "Pi" JumbleAngle = "Arccos(1/3)" PlaneDistances = "-D; D" FixedLayers = "1"> #Type = "Sphere" Radius = " W " Side = "1"#
+        <Axis NormVector = " 0;  1; 1" />
+        <Axis NormVector = " 1;  0; 1" />
+        <Axis NormVector = " 0; -1; 1" />
+        <Axis NormVector = "-1;  0; 1" />
+        <Axis NormVector = "-1;  1; 0" />
+        <Axis NormVector = " 1;  1; 0" />
+    </Axes>
+
+    <Figure>
+        <LoadFrom File = "Figures\Cube.xml" />
+
+        <SplitByAxes/>
+
+    </Figure>
+</xml>

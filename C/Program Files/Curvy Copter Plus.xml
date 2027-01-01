@@ -1,0 +1,210 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml Data_Version = "2" >
+
+    <Interface>
+        <Name>Curvy Copter Plus</Name>
+        <Menu>Other cubes\Edge Turning\Helicopter cube\Curvy Copter Plus</Menu>
+        <Inventor>Tom van der Zanden</Inventor>
+        <Programmer>Skallos</Programmer>
+        <Added>2017-05-17</Added>
+        <Link>https://twistypuzzles.com/app/museum/museum_showitem.php?pkey=1687</Link>
+    </Interface>
+
+    <Script>
+        W := 0.5;
+
+        D := 0;
+    </Script>
+
+    <Axes TurningAngles = "Pi" JumbleAngle = "Arccos(1/3)" PlaneDistances = "-D; D"> #Type = "Cone" SlopeAngle = " Pi / 4 " Side = "1"#
+        <Axis NormVector = " 0;  1; 1" />
+        <Axis NormVector = " 1;  0; 1" />
+        <Axis NormVector = " 0; -1; 1" />
+        <Axis NormVector = "-1;  0; 1" />
+        <Axis NormVector = "-1;  1; 0" />
+        <Axis NormVector = " 1;  1; 0" />
+    </Axes>
+
+    <Figure>
+        <LoadFrom File = "Figures\Cube.xml" />
+
+        <SplitByAxes/>
+
+    
+    #Edit#
+        <Turn Axis="0" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="4" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="0" From="1"/>
+        <Turn Axis="4" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="0" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="3" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="5" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="3" From="1"/>
+        <Turn Axis="5" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="3" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="2" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="4" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="2" From="1"/>
+        <Turn Axis="4" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="2" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="1" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="5" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="1" From="1"/>
+        <Turn Axis="5" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="1" Layers="1" Angle="1.230959417341"/>
+    #/Edit#
+
+
+
+    #Edit#
+        <Turn Axis="4" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="0" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="4" From="0"/>
+        <Turn Axis="0" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="4" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="3" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="2" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="3" From="0"/>
+        <Turn Axis="2" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="3" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="5" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="0" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="5" From="1"/>
+        <Turn Axis="0" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="5" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="1" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="2" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="1" From="1"/>
+        <Turn Axis="2" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="1" Layers="1" Angle="1.230959417341"/>
+    #/Edit#
+
+    #Edit#
+        <Turn Axis="4" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="1" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="4" From="0"/>
+        <Turn Axis="1" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="4" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="2" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="3" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="2" From="1"/>
+        <Turn Axis="3" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="2" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="5" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="1" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="5" From="0"/>
+        <Turn Axis="1" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="5" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="0" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="3" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="0" From="0"/>
+        <Turn Axis="3" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="0" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="1" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="0" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="1" From="0"/>
+        <Turn Axis="0" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="1" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="5" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="2" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="5" From="0"/>
+        <Turn Axis="2" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="5" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="3" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="0" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="3" From="1"/>
+        <Turn Axis="0" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="3" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="4" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="2" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="4" From="1"/>
+        <Turn Axis="2" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="4" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="1" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="4" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="1" From="0"/>
+        <Turn Axis="4" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="1" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="2" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="5" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="2" From="0"/>
+        <Turn Axis="5" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="2" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="3" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="4" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="3" From="0"/>
+        <Turn Axis="4" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="3" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="0" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="5" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="0" From="0"/>
+        <Turn Axis="5" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="0" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="0" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="1" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="0" From="1"/>
+        <Turn Axis="1" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="0" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="5" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="3" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="5" From="1"/>
+        <Turn Axis="3" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="5" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="2" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="1" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="2" From="0"/>
+        <Turn Axis="1" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="2" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="4" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="3" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="4" From="1"/>
+        <Turn Axis="3" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="4" Layers="1" Angle="1.230959417341"/>
+    #/Edit#
+
+    #Edit#
+        <Turn Axis="1" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="4" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="1" From="0"/>
+        <Turn Axis="4" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="1" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="2" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="5" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="2" From="0"/>
+        <Turn Axis="5" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="2" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="3" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="4" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="3" From="0"/>
+        <Turn Axis="4" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="3" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="0" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="5" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="0" From="0"/>
+        <Turn Axis="5" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="0" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="0" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="1" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="0" From="1"/>
+        <Turn Axis="1" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="0" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="5" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="3" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="5" From="1"/>
+        <Turn Axis="3" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="5" Layers="1" Angle="1.230959417341"/>
+        <Turn Axis="2" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="1" Layers="0" Angle="-1.230959417341"/>
+        <Split Axis="2" From="0"/>
+        <Turn Axis="1" Layers="0" Angle="-5.052225889839"/>
+        <Turn Axis="2" Layers="0" Angle="-1.230959417341"/>
+        <Turn Axis="4" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="3" Layers="1" Angle="1.230959417341"/>
+        <Split Axis="4" From="1"/>
+        <Turn Axis="3" Layers="1" Angle="5.052225889839"/>
+        <Turn Axis="4" Layers="1" Angle="1.230959417341"/>
+    #/Edit#
+
+
+</Figure>
+</xml>

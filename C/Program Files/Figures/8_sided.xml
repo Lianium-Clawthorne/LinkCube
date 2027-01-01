@@ -1,0 +1,31 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml Data_Version = "2" >
+
+    <Interface>
+        <Name>正八面体_stp</Name>
+    </Interface>
+
+    <Figure>
+
+        <Part>
+            <Vertices>
+                <Add Vector="0; 0.5; 0"/>
+                <Add Vector="0.5; 0; 0"/>
+                <Add Vector="0; 0; -0.5"/>
+                <Add Vector="0; -0.5; 0"/>
+                <Add Vector="-0.5; 0; 0"/>
+                <Add Vector="0; 0; 0.5"/>
+            </Vertices>
+            <Faces>
+                <Face Color="FF9900" VertexIndexes="0; 1; 2"/>
+                <Face Color="00FF00" VertexIndexes="3; 2; 1"/>
+                <Face Color="F2F2F2" VertexIndexes="4; 2; 3"/>
+                <Face Color="FFFF00" VertexIndexes="1; 0; 5"/>
+                <Face Color="0044FF" VertexIndexes="0; 2; 4"/>
+                <Face Color="0099FF" VertexIndexes="5; 0; 4"/>
+                <Face Color="CCFF99" VertexIndexes="5; 4; 3"/>
+                <Face Color="FF0000" VertexIndexes="3; 1; 5"/>
+            </Faces>
+        </Part>
+    </Figure>
+</xml>

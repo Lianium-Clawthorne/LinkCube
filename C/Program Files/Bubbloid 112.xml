@@ -1,0 +1,139 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml Data_Version = "2" >
+
+    <Interface>
+        <Name>Bubbloid 112</Name>
+        <Menu>Other cubes\Vertex Turning\Bubbloid 112</Menu>
+        <Inventor>Carl Hoff</Inventor>
+        <Programmer>Skallos</Programmer>
+        <Added>2018-11-17</Added>
+        <Link>https://twistypuzzles.com/app/museum/museum_showitem.php?pkey=3488</Link>
+    </Interface>
+
+    <Script>
+        W := 0.5;
+
+        WX := W;
+        WY := W;
+        WZ := 4 * W / 5;
+
+        D := W * sqrt(3) * 3/5;
+        Ax := WZ - W;
+
+    </Script>
+
+    <Axes TurningAngles = "2 * Pi / 3" PlaneDistances = "D" FixedLayers = "0" >
+        <Axis NormVector = " 1; 1; 1" BaseVector = "0; 0; Ax" />
+        <Axis NormVector = "-1; 1; 1" BaseVector = "0; 0; Ax" />
+        <Axis NormVector = " 1;-1; 1" BaseVector = "0; 0; Ax" />
+        <Axis NormVector = "-1;-1; 1" BaseVector = "0; 0; Ax" />
+        <Axis NormVector = " 1; 1;-1" BaseVector = "0; 0;-Ax" />
+        <Axis NormVector = "-1; 1;-1" BaseVector = "0; 0;-Ax" />
+        <Axis NormVector = " 1;-1;-1" BaseVector = "0; 0;-Ax" />
+        <Axis NormVector = "-1;-1;-1" BaseVector = "0; 0;-Ax" />
+    </Axes>
+
+    <Figure>
+        <LoadFrom File = "Figures\Cuboid.xml" />
+
+        <SplitByAxes/>
+
+        <!-- Cut 1: i = 0 -->
+        <Turn Axis = "0" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 2: i = 1 -->
+        <Turn Axis = "1" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 3: i = 2 -->
+        <Turn Axis = "2" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 4: i = 3 -->
+        <Turn Axis = "3" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 5: i = 4 -->
+        <Turn Axis = "4" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 6: i = 5 -->
+        <Turn Axis = "5" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 7: i = 6 -->
+        <Turn Axis = "6" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 8: i = 7 -->
+        <Turn Axis = "7" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 9: i = 0 -->
+        <Turn Axis = "0" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 10: i = 1 -->
+        <Turn Axis = "1" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 11: i = 2 -->
+        <Turn Axis = "2" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 12: i = 3 -->
+        <Turn Axis = "3" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 13: i = 4 -->
+        <Turn Axis = "4" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 14: i = 5 -->
+        <Turn Axis = "5" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 15: i = 6 -->
+        <Turn Axis = "6" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 16: i = 7 -->
+        <Turn Axis = "7" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 17: i = 0 -->
+        <Turn Axis = "0" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 18: i = 1 -->
+        <Turn Axis = "1" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 19: i = 2 -->
+        <Turn Axis = "2" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 20: i = 3 -->
+        <Turn Axis = "3" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 21: i = 4 -->
+        <Turn Axis = "4" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 22: i = 5 -->
+        <Turn Axis = "5" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 23: i = 6 -->
+        <Turn Axis = "6" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <!-- Cut 24: i = 7 -->
+        <Turn Axis = "7" Angle = "2 * Pi / 3" Layer = "1" />
+        <SplitByAxes/>
+
+        <Undo Repeat = "24"/>
+    </Figure>
+</xml>

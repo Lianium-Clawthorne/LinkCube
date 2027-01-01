@@ -1,0 +1,80 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml Data_Version = "2" >
+
+    <Interface>
+        <Name>Wheel Of Wisdom</Name>
+        <Menu>Other forms\Wheel\Wheel Cube\Wheel Of Wisdom</Menu>
+        <Inventor>Daqing Bao</Inventor>
+        <Programmer>Boris</Programmer>
+        <Added>2014-04-01</Added>
+        <Link>https://twistypuzzles.com/app/museum/museum_showitem.php?pkey=4666</Link>
+    </Interface>
+
+    <Script>
+        W := 0.425;
+        D1 := W / 3;
+        D2 := W;
+        RC := D1 / cos(3 * Pi / 8);
+        H := 0.1;
+
+    </Script>
+
+    <Axes TurningAngles = " Pi/4" PlaneDistances = "-D2; D2" FixedLayers = "1">
+        <Axis NormVector = " 1; 0; 0" />
+        <Axis NormVector = " 0; 1; 0" />
+        <Axis NormVector = " 0; 0; 1" />
+    </Axes>
+
+    <Axes TurningAngles = " Pi/2" PlaneDistances = "-D1; D1; -D2 ; D2" >
+        <Axis NormVector = " 1; 0; 0" />
+        <Axis NormVector = " 0; 1; 0" />
+        <Axis NormVector = " 0; 0; 1" />
+    </Axes>
+
+    <Figure>
+        <LoadFrom File = "Figures\Cube.xml" />
+
+
+        <Cylinder Radius = "RC" Color = "C80000" >
+            <Base X = "-W" Y = "0" Z = "0" />
+            <Top  X = "-(W + H)" Y = "0" Z = "0" Color = "C80000" />
+        </Cylinder>
+
+        <Cylinder Radius = "RC" Color = "FF800A" >
+            <Base X = "W" Y = "0" Z = "0" />
+            <Top  X = "W + H" Y = "0" Z = "0" Color = "FF800A" />
+        </Cylinder>        
+
+        <Cylinder Radius = "RC" Color = "0000C8" >
+            <Base X = "0" Y = "-W" Z = "0" />
+            <Top  X = "0" Y = "-(W + H)" Z = "0" Color = "0000C8" />
+        </Cylinder>
+
+        <Cylinder Radius = "RC" Color = "009600" >
+            <Base X = "0" Y = "W" Z = "0" />
+            <Top  X = "0" Y = "W + H" Z = "0" Color = "009600" />
+        </Cylinder>
+
+        <Cylinder Radius = "RC" Color = "FFFF00" >
+            <Base X = "0" Y = "0" Z = "-W" />
+            <Top  X = "0" Y = "0" Z = "-(W + H)" Color = "FFFF00" />
+        </Cylinder>
+
+        <Cylinder Radius = "RC" Color = "FFFFFF" >
+            <Base X = "0" Y = "0" Z = "W" />
+            <Top  X = "0" Y = "0" Z = "W + H" Color = "FFFFFF" />
+        </Cylinder>
+
+
+        <SplitByAxes/>
+
+        <Turn Axis = "0" Angle = "Pi/4" Layer = "0" />
+        <Turn Axis = "0" Angle = "Pi/4" Layer = "2" />
+        <Turn Axis = "1" Angle = "Pi/4" Layer = "0" />
+        <Turn Axis = "1" Angle = "Pi/4" Layer = "2" />
+        <Turn Axis = "2" Angle = "Pi/4" Layer = "0" />
+        <Turn Axis = "2" Angle = "Pi/4" Layer = "2" />
+        <SplitByAxes/>
+
+    </Figure>
+</xml>

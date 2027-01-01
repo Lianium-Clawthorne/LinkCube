@@ -1,0 +1,89 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xml Data_Version = "2" >
+
+    <Interface>
+        <Name>Narcissus</Name>
+        <Menu>Other cubes\Vertex Turning\Ivy Cube</Menu>
+        <Inventor>Lianium</Inventor>
+        <Programmer>Lianium</Programmer>
+        <Added>2026-12-18</Added>
+    </Interface>
+
+    <Script>
+
+        W := 0.5;
+
+
+        X := -0.19245009;
+        Y := -0.96225045;
+        Z := -0.19245009;
+
+        D := 0;
+        S := ArcCos(1/3);   
+    </Script>
+
+    <Axes TurningAngles = "Pi * 1 / 3" PlaneDistances = "-D" FixedLayers = "1" >#Type = "Cone" SlopeAngle = "S" Side = "1"#
+        <Axis NormVector = "-1;-1;-1" />
+        <Axis NormVector = " 1; 1;-1" />
+        <Axis NormVector = " 1;-1; 1" />
+        <Axis NormVector = "-1; 1; 1" />
+    </Axes>
+
+    <Axes TurningAngles = "Pi * 1 / 3" PlaneDistances = "-D" FixedLayers = "1" >#Type = "Cone" SlopeAngle = "S" Side = "1"#
+        <Axis NormVector = "-X;-Y;-Z" />4 fb
+        <Axis NormVector = "X;-Y;Z" />
+        <Axis NormVector = "-X;Y;Z" />
+        <Axis NormVector = "X;Y;-Z" />
+
+        <Axis NormVector = "-X;-Z;-Y" />8 ud
+        <Axis NormVector = "X;-Z;Y" />
+        <Axis NormVector = "-X;Z;Y" />
+        <Axis NormVector = "X;Z;-Y" />
+
+        <Axis NormVector = "-Y;-X;-Z" />12 lr
+        <Axis NormVector = "Y;-X;Z" />
+        <Axis NormVector = "-Y;X;Z" />
+        <Axis NormVector = "Y;X;-Z" />        
+    </Axes>
+
+    <Figure>
+        <LoadFrom File = "Figures\Cube.xml" />
+
+        <Split Axis = "0" From  = "1" />
+        <Split Axis = "1" From  = "1" />
+        <Split Axis = "2" From  = "1" />
+        <Split Axis = "3" From  = "1" />
+
+        <Turn Axis = "0" Layer = "0" Angle = "Pi * 1 / 3" /> 
+
+        <Split Axis = "5" From  = "1" />
+        <Split Axis = "11" From  = "1" />        
+        <Split Axis = "14" From  = "1" />
+        <Undo Repeat = "1"/> 
+
+        <Turn Axis = "1" Layer = "0" Angle = "Pi * 1 / 3" /> 
+
+        <Split Axis = "6" From  = "1" />
+        <Split Axis = "8" From  = "1" />
+        <Split Axis = "13" From  = "1" />
+        <Undo Repeat = "1"/> 
+
+        <Turn Axis = "2" Layer = "0" Angle = "Pi * 1 / 3" /> 
+
+        <Split Axis = "4" From  = "1" />
+        <Split Axis = "10" From  = "1" />
+        <Split Axis = "15" From  = "1" />
+        <Undo Repeat = "1"/>  
+
+        <Turn Axis = "3" Layer = "0" Angle = "Pi * 1 / 3" /> 
+
+        <Split Axis = "7" From  = "1" />
+        <Split Axis = "9" From  = "1" />
+        <Split Axis = "12" From  = "1" />
+        <Undo Repeat = "1" />
+
+        #Subtract SphereRadius = "0.8 * W" /#
+
+    </Figure>
+
+</xml>
